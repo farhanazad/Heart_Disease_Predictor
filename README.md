@@ -2,9 +2,8 @@
 
 A Machine Learning-based web application that predicts the likelihood of heart disease using patient medical information. This project uses a **Support Vector Machine (SVM)** classifier and **Streamlit** to provide an interactive prediction interface.
 
-## 🚀 Live Demo
+## 🚀 Live Demo: https://heartdiseasepredictorgit-zwpxrh24se3sri6bgerdz3.streamlit.app/
 
-[https://heartdiseasepredictorgit-zwpxrh24se3sri6bgerdz3.streamlit.app/]()
 
 ## 📌 Project Overview
 
